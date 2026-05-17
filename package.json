@@ -1,0 +1,16 @@
+{
+  "name": "1plab2_tapia",
+  "version": "1.0.0",
+  "description": "Aplicacion distribuida basica con WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "socket.io": "^4.8.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
